@@ -5,21 +5,21 @@
 class Moa < Formula
   desc "Self-hosted coding agent you can steer from anywhere"
   homepage "https://letmoa.run"
-  version "0.53.0"
+  version "0.54.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/e-aleixandre/moa/releases/download/v0.53.0/moa_0.53.0_darwin_amd64.tar.gz"
-      sha256 "ebffdcd6cbe81214caeeed44aa93b67b08d41cf955abed3fd5120e7bd9e597f9"
+      url "https://github.com/e-aleixandre/moa/releases/download/v0.54.0/moa_0.54.0_darwin_amd64.tar.gz"
+      sha256 "2b39101537be595bf3cdb2bd711ffeac66ab83282ff32f8321a19cf397f8feee"
 
       define_method(:install) do
         bin.install "moa"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/e-aleixandre/moa/releases/download/v0.53.0/moa_0.53.0_darwin_arm64.tar.gz"
-      sha256 "7753b74e94afb29219cd8aa4e47cb1c1d61e04c1edcbf123bc530febc35f0740"
+      url "https://github.com/e-aleixandre/moa/releases/download/v0.54.0/moa_0.54.0_darwin_arm64.tar.gz"
+      sha256 "bdf208825a42c0053d21bd9022661e2cbe7dd58bcd4e2695656a2a21d4ba8f82"
 
       define_method(:install) do
         bin.install "moa"
@@ -29,15 +29,15 @@ class Moa < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/e-aleixandre/moa/releases/download/v0.53.0/moa_0.53.0_linux_amd64.tar.gz"
-      sha256 "116d7f92e116e99209340271268f77347d34ef5d1148d376760d5d88aca33d5c"
+      url "https://github.com/e-aleixandre/moa/releases/download/v0.54.0/moa_0.54.0_linux_amd64.tar.gz"
+      sha256 "24204463d9d83fa55ad51a2f8352d9d03ef23acdd5b2f201ab63e95dc6f4f44c"
       define_method(:install) do
         bin.install "moa"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/e-aleixandre/moa/releases/download/v0.53.0/moa_0.53.0_linux_arm64.tar.gz"
-      sha256 "583e19c6b5946d5dec8f41d2239c9dc88125205310a1a7bdeefc154bd45a0c5d"
+      url "https://github.com/e-aleixandre/moa/releases/download/v0.54.0/moa_0.54.0_linux_arm64.tar.gz"
+      sha256 "6d0e3c4dff3f1b42112924965fe6aa499293eb7ca326724d0d0d9e9d4100f4d2"
       define_method(:install) do
         bin.install "moa"
       end
